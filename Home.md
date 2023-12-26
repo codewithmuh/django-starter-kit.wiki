@@ -23,13 +23,15 @@ For more detailed instructions, refer to the [README.md](https://github.com/code
 
 ## FAQs
 
-### Question 1
 
-[Answer here]
+### Question 1: How do I customize environment variables for my Django project?
 
-### Question 2
+**Answer:** To customize environment variables, navigate to the project's root directory and locate the `.env` file. Open this file using a text editor and modify the variables according to your project requirements. Ensure that you save the changes before running the setup command.
 
-[Answer here]
+### Question 2: Can I contribute to the Django Starter Kit?
+
+**Answer:** Absolutely! Contributions are highly welcomed. You can contribute to the Django Starter Kit by forking the repository, making your changes on a new branch, and submitting a pull request. Make sure to follow the contribution guidelines outlined in the repository's README.md file.
+
 
 ## Contribution Guidelines
 
